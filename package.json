@@ -1,0 +1,17 @@
+{
+  "name": "form-submission-github",
+  "version": "1.0.0",
+  "description": "Project for submitting form to Github",
+  "license": "ISC",
+  "author": "Jayachandran",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
