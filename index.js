@@ -1,8 +1,10 @@
 import express from "express";
 import fetch from "node-fetch";
+import dotenv from "dotenv";
 
 const app = express();
 app.use(express.json());
+dotenv.config();
 
 app.post("/zeroheight-feedback", async (req, res) => {
   const feedback = req.body;
@@ -31,5 +33,5 @@ ${feedback.comment}
 
   res.status(200).send("Issue created in GitHub");
 });
-
+console.log(`GitHub Token:, ${process.env.GITHUB_TOKEN}`);
 app.listen(3000, () => console.log("Listening on port 3000"));
